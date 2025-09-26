@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="06bbc13f534032108ca351a0a0490e33" label="Response" max_length="40" name="x_1815678_online_0_response" type="collection">
+        <element label="Score" max_length="40" name="score" type="integer"/>
+        <element label="Question" max_length="32" name="question" reference="x_1815678_online_0_question" type="reference"/>
+        <element label="Answer" max_length="40" name="answer" type="string"/>
+        <element label="Candidate" max_length="32" name="candidate" reference="x_1815678_online_0_candidate" type="reference"/>
+        <element label="Is Correct" max_length="40" name="is_correct" type="string"/>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+        <index name="index2">
+            <element name="question"/>
+        </index>
+    </element>
+</database>

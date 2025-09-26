@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller=function() {
+  /* widget controller */
+  var c = this;
+};]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id/>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Assessment Result</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  data.candidateSysId = $sp.getParameter('candidate') || options.candidate;
+  if (!data.candidateSysId) {
+    data.error = 'Candidate missing. Please start from the assessment link.';
+    return;
+  }
+
+  // find the latest result for this candidate
+  var r = new GlideRecord('result');
+  r.addQuery('u_candidate', data.candidateSysId);
+  r.orderByDesc('u_evaluated_on');
+  r.setLimit(1);
+  r.query();
+  if (r.next()) {
+    data.result = {
+      score: '' + (r.u_score_total || 0),
+      threshold: '' + (r.u_threshold || 0),
+      result: '' + (r.u_result || ''),
+      evaluated_on: r.u_evaluated_on.getDisplayValue()
+    };
+  } else {
+    data.error = 'Result not available yet. If you just submitted, the system may be processing it — try refreshing in a few seconds.';
+  }
+
+  // candidate name
+  var cand = new GlideRecord('candidate');
+  if (cand.get(data.candidateSysId)) data.candidate_name = '' + (cand.u_name || cand.name || '');
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:28:38</sys_created_on>
+        <sys_id>5f074144535032108ca351a0a0490eb5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assessment Result</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sp_widget_5f074144535032108ca351a0a0490eb5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:28:38</sys_updated_on>
+        <template><![CDATA[<div ng-if="data.error">
+  <div class="alert alert-info">{{data.error}}</div>
+</div>
+
+<div ng-if="data.result">
+  <h3>Assessment Result</h3>
+  <p><strong>Candidate:</strong> {{data.candidate_name}}</p>
+  <p><strong>Score:</strong> {{data.result.score}}</p>
+  <p><strong>Threshold:</strong> {{data.result.threshold}}</p>
+  <p><strong>Result:</strong> <span ng-class="{'text-success': data.result.result == 'Pass', 'text-danger': data.result.result == 'Fail'}">{{data.result.result}}</span></p>
+  <p><strong>Evaluated on:</strong> {{data.result.evaluated_on}}</p>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

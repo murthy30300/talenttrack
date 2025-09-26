@@ -1,0 +1,3143 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_action_type_definition">
+    <sys_hub_action_type_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <active>true</active>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <ih_action>false</ih_action>
+        <internal_name>evaluate_candidate</internal_name>
+        <label_cache>[{"name":"{{action.candidate_sys_id}}","label":"action➛Candidate Sys ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <master_snapshot>07468dc0535032108ca351a0a0490e1c</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Evaluate Candidate</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <state>published</state>
+        <sys_class_name>sys_hub_action_type_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:11:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7183c9cc531032108ca351a0a0490e6e</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Evaluate Candidate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_hub_action_type_definition_7183c9cc531032108ca351a0a0490e6e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:24:00</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:03</sys_created_on>
+        <sys_id>04a54980535032108ca351a0a0490e6b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Score">bb954980535032108ca351a0a0490e01</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>28b3cdcc531032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:12:36</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
+        <variable display_value="Action Status">94b3cdcc531032108ca351a0a0490e6d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>9</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>3046c9c0535032108ca351a0a0490e88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>ganesh@gmail.com</value>
+        <variable display_value="Candidate Email">08a54980535032108ca351a0a0490e3c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>7</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>3446c9c0535032108ca351a0a0490e87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>Python</value>
+        <variable display_value="Technology Name">00a54980535032108ca351a0a0490e34</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>7c46c9c0535032108ca351a0a0490e87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>Ganesh</value>
+        <variable display_value="Candidate Name">44a54980535032108ca351a0a0490e23</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>acb3cdcc531032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:12:36</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">e8b3cdcc531032108ca351a0a0490e83</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>b446c9c0535032108ca351a0a0490e86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>Fail</value>
+        <variable display_value="Result">c0a54980535032108ca351a0a0490e1a</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:03</sys_created_on>
+        <sys_id>c4a54980535032108ca351a0a0490e6b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>3</value>
+        <variable display_value="Threshold">08a54980535032108ca351a0a0490e09</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>8</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>f046c9c0535032108ca351a0a0490e88</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>ganesh.result</value>
+        <variable display_value="Candidate Link">04a54980535032108ca351a0a0490e38</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_definition</document>
+        <document_key>7183c9cc531032108ca351a0a0490e6e</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>f446c9c0535032108ca351a0a0490e87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <value>gale.nolau@example.com</value>
+        <variable display_value="SPOC Email">0ca54980535032108ca351a0a0490e40</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e^id=7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=7183c9cc531032108ca351a0a0490e6e^sys_idNOT INfb950980535032108ca351a0a0490ef2"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</action>
+        <cid>a28ea998-e497-46fd-a0d5-aab89a4f47df</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>fb950980535032108ca351a0a0490ef2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=fb950980535032108ca351a0a0490ef2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>fb950980535032108ca351a0a0490ef2</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>7b950980535032108ca351a0a0490eff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+  try {&#13;
+    var candidateSysId = inputs.candidate_sys_id + ''; &#13;
+    var total = 0;&#13;
+&#13;
+    // 1) Sum scores&#13;
+    var respGR = new GlideRecord('response');&#13;
+    respGR.addQuery('u_candidate', candidateSysId);&#13;
+    respGR.query();&#13;
+    while (respGR.next()) {&#13;
+      total += parseInt('' + respGR.u_score, 10) || 0;&#13;
+    }&#13;
+&#13;
+    // 2) Candidate + Technology details&#13;
+    var candidateName = '';&#13;
+    var candidateEmail = '';&#13;
+    var techName = '';&#13;
+    var techSysId = '';&#13;
+    var threshold = 0;&#13;
+    var spocEmail = '';&#13;
+    var spocSysId = '';&#13;
+&#13;
+    var candGR = new GlideRecord('candidate');&#13;
+    if (candGR.get(candidateSysId)) {&#13;
+      candidateName = '' + (candGR.u_name || '');&#13;
+      candidateEmail = '' + (candGR.u_email || '');&#13;
+      techSysId = '' + (candGR.u_technology || '');&#13;
+    }&#13;
+&#13;
+    if (techSysId) {&#13;
+      var techGR = new GlideRecord('technology');&#13;
+      if (techGR.get(techSysId)) {&#13;
+        techName = '' + (techGR.u_name || '');&#13;
+        threshold = parseInt('' + (techGR.u_threshold_score || 0), 10) || 0;&#13;
+        spocSysId = '' + (techGR.u_spoc || '');&#13;
+        if (spocSysId) {&#13;
+          var spoc = new GlideRecord('sys_user');&#13;
+          if (spoc.get(spocSysId)) spocEmail = '' + (spoc.email || '');&#13;
+        }&#13;
+      }&#13;
+    }&#13;
+&#13;
+    // 3) Decide pass/fail&#13;
+    var resultVal = (total &gt;= threshold) ? 'Pass' : 'Fail';&#13;
+&#13;
+    // 4) Insert/update Result&#13;
+    var resGR = new GlideRecord('result');&#13;
+    resGR.addQuery('u_candidate', candidateSysId);&#13;
+    resGR.query();&#13;
+    if (resGR.next()) {&#13;
+      resGR.u_score_total = total;&#13;
+      resGR.u_result = resultVal;&#13;
+      resGR.u_threshold = threshold;&#13;
+      resGR.u_evaluated_on = new GlideDateTime();&#13;
+      resGR.update();&#13;
+    } else {&#13;
+      resGR.initialize();&#13;
+      resGR.u_candidate = candidateSysId;&#13;
+      resGR.u_score_total = total;&#13;
+      resGR.u_result = resultVal;&#13;
+      resGR.u_threshold = threshold;&#13;
+      resGR.u_evaluated_on = new GlideDateTime();&#13;
+      resGR.insert();&#13;
+    }&#13;
+&#13;
+    // 5) Map values to Outputs&#13;
+    outputs.score = total;&#13;
+    outputs.threshold = threshold;&#13;
+    outputs.result = resultVal;&#13;
+    outputs.candidate_email = candidateEmail;&#13;
+    outputs.spoc_email = spocEmail;&#13;
+    outputs.candidate_name = candidateName;&#13;
+    outputs.tech_name = techName;&#13;
+&#13;
+    var base = gs.getProperty('glide.servlet.uri');&#13;
+    outputs.candidate_link = base + 'nav_to.do?uri=' + 'candidate.do?sys_id=' + candidateSysId;&#13;
+&#13;
+  } catch (ex) {&#13;
+    gs.error('Evaluate Candidate Action failed: ' + ex);&#13;
+    outputs.score = 0;&#13;
+    outputs.threshold = 0;&#13;
+    outputs.result = 'Error';&#13;
+  }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>fb950980535032108ca351a0a0490ef2</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>b7950980535032108ca351a0a0490eff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=fb950980535032108ca351a0a0490ef2"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=fb950980535032108ca351a0a0490ef2"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=fb950980535032108ca351a0a0490ef2"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=fb950980535032108ca351a0a0490ef2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=fb950980535032108ca351a0a0490ef2"/>
+    <sys_hub_action_input action="delete_multiple" query="model=7183c9cc531032108ca351a0a0490e6e^sys_idNOT INfb958580535032108ca351a0a0490eb2"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=423db313-f71b-46eb-b01e-030e3913cb64</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_sys_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Sys ID</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_input_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:01</sys_created_on>
+        <sys_id>fb958580535032108ca351a0a0490eb2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fb958580535032108ca351a0a0490eb2"/>
+    <sys_hub_action_output action="delete_multiple" query="model=7183c9cc531032108ca351a0a0490e6e^sys_idNOT IN00a54980535032108ca351a0a0490e34,04a54980535032108ca351a0a0490e38,08a54980535032108ca351a0a0490e09,08a54980535032108ca351a0a0490e3c,0ca54980535032108ca351a0a0490e40,44a54980535032108ca351a0a0490e23,94b3cdcc531032108ca351a0a0490e6d,bb954980535032108ca351a0a0490e01,c0a54980535032108ca351a0a0490e1a,e8b3cdcc531032108ca351a0a0490e83"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=5d3d70f3-bb47-48c2-94ff-8c6535f63fd0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>technology_name</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Technology Name</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>7</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>00a54980535032108ca351a0a0490e34</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=00a54980535032108ca351a0a0490e34"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=00a54980535032108ca351a0a0490e34"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=90701c06-2d68-4dcc-a92b-18ef8f110b03</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_link</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Link</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>8</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>04a54980535032108ca351a0a0490e38</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=04a54980535032108ca351a0a0490e38"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=04a54980535032108ca351a0a0490e38"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=0ae80374-c872-45a4-a4b9-b7cfa66d094e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>threshold</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Threshold</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>08a54980535032108ca351a0a0490e09</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=08a54980535032108ca351a0a0490e09"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=08a54980535032108ca351a0a0490e09"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=6adfffba-e296-401b-83d3-46196db54042</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_email</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Email</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>9</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>08a54980535032108ca351a0a0490e3c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=08a54980535032108ca351a0a0490e3c"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=08a54980535032108ca351a0a0490e3c"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=fd93ca1e-b5f5-4084-8988-eadc6c37a90a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>spoc_email</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>SPOC Email</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>10</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>0ca54980535032108ca351a0a0490e40</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0ca54980535032108ca351a0a0490e40"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0ca54980535032108ca351a0a0490e40"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=241358da-52f0-49c9-8741-a4f28aa2aaf3</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_name</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Name</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>6</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>44a54980535032108ca351a0a0490e23</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=44a54980535032108ca351a0a0490e23"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=44a54980535032108ca351a0a0490e23"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=a44dff43-eaf6-45c3-9255-a043c5425f06</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>94b3cdcc531032108ca351a0a0490e6d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=94b3cdcc531032108ca351a0a0490e6d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=94b3cdcc531032108ca351a0a0490e6d"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=48a6a18c-5c10-41f3-8ec7-15608d9ed842</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>score</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Score</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>bb954980535032108ca351a0a0490e01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bb954980535032108ca351a0a0490e01"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=bb954980535032108ca351a0a0490e01^sys_idNOT IN3046c9c0535032108ca351a0a0490e84"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>score</input_name>
+        <instance>bb954980535032108ca351a0a0490e01</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"score":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:49</sys_created_on>
+        <sys_id>3046c9c0535032108ca351a0a0490e84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=e8bb05ca-3238-4f5f-88c9-fa011e9c3047</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>result</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Result</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>c0a54980535032108ca351a0a0490e1a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c0a54980535032108ca351a0a0490e1a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c0a54980535032108ca351a0a0490e1a"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=c291a358-130e-48cf-a11e-888dd27ecbf9,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</model>
+        <model_id>7183c9cc531032108ca351a0a0490e6e</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>e8b3cdcc531032108ca351a0a0490e83</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e8b3cdcc531032108ca351a0a0490e83"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=e8b3cdcc531032108ca351a0a0490e83"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=7183c9cc531032108ca351a0a0490e6e^sys_idNOT INecb3cdcc531032108ca351a0a0490e9c"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</action_type_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>ecb3cdcc531032108ca351a0a0490e9c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:12:36</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=ecb3cdcc531032108ca351a0a0490e9c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_sys_id</element>
+        <help/>
+        <hint/>
+        <label>Candidate Sys ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:01</sys_created_on>
+        <sys_id>f7950980535032108ca351a0a0490eda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>score</element>
+        <help/>
+        <hint/>
+        <label>Score</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>08a54980535032108ca351a0a0490e05</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>68b3cdcc531032108ca351a0a0490e89</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:12:36</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>threshold</element>
+        <help/>
+        <hint/>
+        <label>Threshold</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>80a54980535032108ca351a0a0490e19</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>result</element>
+        <help/>
+        <hint/>
+        <label>Result</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>84a54980535032108ca351a0a0490e1d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>technology_name</element>
+        <help/>
+        <hint/>
+        <label>Technology Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>c0a54980535032108ca351a0a0490e37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_link</element>
+        <help/>
+        <hint/>
+        <label>Candidate Link</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>c4a54980535032108ca351a0a0490e3b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_email</element>
+        <help/>
+        <hint/>
+        <label>Candidate Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>c8a54980535032108ca351a0a0490e3f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_name</element>
+        <help/>
+        <hint/>
+        <label>Candidate Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>cca54980535032108ca351a0a0490e32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>spoc_email</element>
+        <help/>
+        <hint/>
+        <label>SPOC Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:21:02</sys_created_on>
+        <sys_id>cca54980535032108ca351a0a0490e43</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:21:02</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:12:36</sys_created_on>
+        <sys_id>ecb3cdcc531032108ca351a0a0490e71</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:12:36</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_7183c9cc531032108ca351a0a0490e6e"/>
+    <sys_hub_action_plan action="delete_multiple" query="action_id=7183c9cc531032108ca351a0a0490e6e^sys_idNOT IN3f468dc0535032108ca351a0a0490efc"/>
+    <sys_hub_action_plan action="INSERT_OR_UPDATE">
+        <action_id display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</action_id>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"3f468dc0535032108ca351a0a0490efc","name":"plan","plan_signature":null}}</plan>
+        <snapshot>9f468dc0535032108ca351a0a0490e9e</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:24:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3f468dc0535032108ca351a0a0490efc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:24:01</sys_updated_on>
+    </sys_hub_action_plan>
+    <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <action_status/>
+        <action_template/>
+        <annotation/>
+        <attributes>{labelCacheCleanUpExecuted=true}</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>evaluate_candidate</internal_name>
+        <label_cache>[{"name":"{{action.candidate_sys_id}}","label":"action➛Candidate Sys ID","type":"action","ref":"","reference_display":"","base_type":"string","parent_table_name":"","column_name":"","choices":null,"attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Evaluate Candidate</name>
+        <natlang/>
+        <outputs/>
+        <parent_action display_value="Evaluate Candidate">7183c9cc531032108ca351a0a0490e6e</parent_action>
+        <sys_class_name>sys_hub_action_type_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>07468dc0535032108ca351a0a0490e1c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <system_level>false</system_level>
+        <type/>
+    </sys_hub_action_type_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=07468dc0535032108ca351a0a0490e1c"/>
+    <sys_variable_value action="delete_multiple" query="document_key=07468dc0535032108ca351a0a0490e1c"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>9</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>1b468dc0535032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>ganesh@gmail.com</value>
+        <variable display_value="Candidate Email">93468dc0535032108ca351a0a0490e7e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>5</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>1f468dc0535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>0</value>
+        <variable display_value="Don't Treat as Error">c7468dc0535032108ca351a0a0490e5e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>6</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>57468dc0535032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>Ganesh</value>
+        <variable display_value="Candidate Name">1f468dc0535032108ca351a0a0490e64</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>7</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>5b468dc0535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>Python</value>
+        <variable display_value="Technology Name">53468dc0535032108ca351a0a0490e69</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>93468dc0535032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>3</value>
+        <variable display_value="Threshold">8f468dc0535032108ca351a0a0490e55</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>97468dc0535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Score">47468dc0535032108ca351a0a0490e40</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>9f468dc0535032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
+        <variable display_value="Action Status">43468dc0535032108ca351a0a0490e45</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>4</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>d3468dc0535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>Fail</value>
+        <variable display_value="Result">83468dc0535032108ca351a0a0490e5a</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>8</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>db468dc0535032108ca351a0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>ganesh.result</value>
+        <variable display_value="Candidate Link">5f468dc0535032108ca351a0a0490e79</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_type_snapshot</document>
+        <document_key>07468dc0535032108ca351a0a0490e1c</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>df468dc0535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <value>gale.nolau@example.com</value>
+        <variable display_value="SPOC Email">d7468dc0535032108ca351a0a0490e82</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c^id=07468dc0535032108ca351a0a0490e1c"/>
+    <sys_hub_step_instance action="delete_multiple" query="action=07468dc0535032108ca351a0a0490e1c^sys_idNOT IN87468dc0535032108ca351a0a0490e28"/>
+    <sys_hub_step_instance action="INSERT_OR_UPDATE">
+        <action display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</action>
+        <cid>a28ea998-e497-46fd-a0d5-aab89a4f47df</cid>
+        <error_handling_type>1</error_handling_type>
+        <extended_inputs/>
+        <extended_outputs/>
+        <icon/>
+        <inputs/>
+        <label>Script step</label>
+        <order>1</order>
+        <outputs/>
+        <section/>
+        <step_type display_value="Script">106afb6647032200b4fad7527c9a71e7</step_type>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>87468dc0535032108ca351a0a0490e28</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+    </sys_hub_step_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=87468dc0535032108ca351a0a0490e28"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>87468dc0535032108ca351a0a0490e28</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>8b468dc0535032108ca351a0a0490e3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <value>(function execute(inputs, outputs) {&#13;
+  try {&#13;
+    var candidateSysId = inputs.candidate_sys_id + ''; &#13;
+    var total = 0;&#13;
+&#13;
+    // 1) Sum scores&#13;
+    var respGR = new GlideRecord('response');&#13;
+    respGR.addQuery('u_candidate', candidateSysId);&#13;
+    respGR.query();&#13;
+    while (respGR.next()) {&#13;
+      total += parseInt('' + respGR.u_score, 10) || 0;&#13;
+    }&#13;
+&#13;
+    // 2) Candidate + Technology details&#13;
+    var candidateName = '';&#13;
+    var candidateEmail = '';&#13;
+    var techName = '';&#13;
+    var techSysId = '';&#13;
+    var threshold = 0;&#13;
+    var spocEmail = '';&#13;
+    var spocSysId = '';&#13;
+&#13;
+    var candGR = new GlideRecord('candidate');&#13;
+    if (candGR.get(candidateSysId)) {&#13;
+      candidateName = '' + (candGR.u_name || '');&#13;
+      candidateEmail = '' + (candGR.u_email || '');&#13;
+      techSysId = '' + (candGR.u_technology || '');&#13;
+    }&#13;
+&#13;
+    if (techSysId) {&#13;
+      var techGR = new GlideRecord('technology');&#13;
+      if (techGR.get(techSysId)) {&#13;
+        techName = '' + (techGR.u_name || '');&#13;
+        threshold = parseInt('' + (techGR.u_threshold_score || 0), 10) || 0;&#13;
+        spocSysId = '' + (techGR.u_spoc || '');&#13;
+        if (spocSysId) {&#13;
+          var spoc = new GlideRecord('sys_user');&#13;
+          if (spoc.get(spocSysId)) spocEmail = '' + (spoc.email || '');&#13;
+        }&#13;
+      }&#13;
+    }&#13;
+&#13;
+    // 3) Decide pass/fail&#13;
+    var resultVal = (total &gt;= threshold) ? 'Pass' : 'Fail';&#13;
+&#13;
+    // 4) Insert/update Result&#13;
+    var resGR = new GlideRecord('result');&#13;
+    resGR.addQuery('u_candidate', candidateSysId);&#13;
+    resGR.query();&#13;
+    if (resGR.next()) {&#13;
+      resGR.u_score_total = total;&#13;
+      resGR.u_result = resultVal;&#13;
+      resGR.u_threshold = threshold;&#13;
+      resGR.u_evaluated_on = new GlideDateTime();&#13;
+      resGR.update();&#13;
+    } else {&#13;
+      resGR.initialize();&#13;
+      resGR.u_candidate = candidateSysId;&#13;
+      resGR.u_score_total = total;&#13;
+      resGR.u_result = resultVal;&#13;
+      resGR.u_threshold = threshold;&#13;
+      resGR.u_evaluated_on = new GlideDateTime();&#13;
+      resGR.insert();&#13;
+    }&#13;
+&#13;
+    // 5) Map values to Outputs&#13;
+    outputs.score = total;&#13;
+    outputs.threshold = threshold;&#13;
+    outputs.result = resultVal;&#13;
+    outputs.candidate_email = candidateEmail;&#13;
+    outputs.spoc_email = spocEmail;&#13;
+    outputs.candidate_name = candidateName;&#13;
+    outputs.tech_name = techName;&#13;
+&#13;
+    var base = gs.getProperty('glide.servlet.uri');&#13;
+    outputs.candidate_link = base + 'nav_to.do?uri=' + 'candidate.do?sys_id=' + candidateSysId;&#13;
+&#13;
+  } catch (ex) {&#13;
+    gs.error('Evaluate Candidate Action failed: ' + ex);&#13;
+    outputs.score = 0;&#13;
+    outputs.threshold = 0;&#13;
+    outputs.result = 'Error';&#13;
+  }&#13;
+})(inputs, outputs);&#13;
+</value>
+        <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_step_instance</document>
+        <document_key>87468dc0535032108ca351a0a0490e28</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>c7468dc0535032108ca351a0a0490e3e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <value>35aa573fd7802200bdbaee5b5e610375</value>
+        <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7^id=87468dc0535032108ca351a0a0490e28"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=87468dc0535032108ca351a0a0490e28"/>
+    <sys_hub_step_ext_input action="delete_multiple" query="model=87468dc0535032108ca351a0a0490e28"/>
+    <sys_hub_step_ext_output action="delete_multiple" query="model=87468dc0535032108ca351a0a0490e28"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=87468dc0535032108ca351a0a0490e28"/>
+    <sys_hub_action_input action="delete_multiple" query="model=07468dc0535032108ca351a0a0490e1c^sys_idNOT IN4b468dc0535032108ca351a0a0490e1f"/>
+    <sys_hub_action_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=423db313-f71b-46eb-b01e-030e3913cb64</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_sys_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Sys ID</label>
+        <mandatory>true</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_input_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>4b468dc0535032108ca351a0a0490e1f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4b468dc0535032108ca351a0a0490e1f"/>
+    <sys_hub_action_output action="delete_multiple" query="model=07468dc0535032108ca351a0a0490e1c^sys_idNOT IN1f468dc0535032108ca351a0a0490e64,43468dc0535032108ca351a0a0490e45,47468dc0535032108ca351a0a0490e40,53468dc0535032108ca351a0a0490e69,5f468dc0535032108ca351a0a0490e79,83468dc0535032108ca351a0a0490e5a,8f468dc0535032108ca351a0a0490e55,93468dc0535032108ca351a0a0490e7e,c7468dc0535032108ca351a0a0490e5e,d7468dc0535032108ca351a0a0490e82"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=241358da-52f0-49c9-8741-a4f28aa2aaf3</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_name</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Name</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>6</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>1f468dc0535032108ca351a0a0490e64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1f468dc0535032108ca351a0a0490e64"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1f468dc0535032108ca351a0a0490e64"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,co_type_name=FDACTIONSTATUS,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object,uiUniqueId=a44dff43-eaf6-45c3-9255-a043c5425f06</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__action_status__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Action Status</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>43468dc0535032108ca351a0a0490e45</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=43468dc0535032108ca351a0a0490e45"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=43468dc0535032108ca351a0a0490e45"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=48a6a18c-5c10-41f3-8ec7-15608d9ed842</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>score</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Score</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>47468dc0535032108ca351a0a0490e40</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=47468dc0535032108ca351a0a0490e40"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=47468dc0535032108ca351a0a0490e40^sys_idNOT IN57468dc0535032108ca351a0a0490e97"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <input_name>score</input_name>
+        <instance>47468dc0535032108ca351a0a0490e40</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"score":{"scriptActive":false}}</script>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>57468dc0535032108ca351a0a0490e97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+    </sys_hub_input_scripts>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=5d3d70f3-bb47-48c2-94ff-8c6535f63fd0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>technology_name</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Technology Name</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>7</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>53468dc0535032108ca351a0a0490e69</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=53468dc0535032108ca351a0a0490e69"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=53468dc0535032108ca351a0a0490e69"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=90701c06-2d68-4dcc-a92b-18ef8f110b03</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_link</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Link</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>8</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>5f468dc0535032108ca351a0a0490e79</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=5f468dc0535032108ca351a0a0490e79"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5f468dc0535032108ca351a0a0490e79"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=e8bb05ca-3238-4f5f-88c9-fa011e9c3047</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>result</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Result</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>83468dc0535032108ca351a0a0490e5a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=83468dc0535032108ca351a0a0490e5a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=83468dc0535032108ca351a0a0490e5a"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=0ae80374-c872-45a4-a4b9-b7cfa66d094e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>threshold</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Threshold</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>8f468dc0535032108ca351a0a0490e55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8f468dc0535032108ca351a0a0490e55"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8f468dc0535032108ca351a0a0490e55"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=6adfffba-e296-401b-83d3-46196db54042</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>candidate_email</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Candidate Email</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>9</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>93468dc0535032108ca351a0a0490e7e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=93468dc0535032108ca351a0a0490e7e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=93468dc0535032108ca351a0a0490e7e"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>action_error_output=true,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=c291a358-130e-48cf-a11e-888dd27ecbf9,visible_in_ui=false</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>true</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>__dont_treat_as_error__</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Don't Treat as Error</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>c7468dc0535032108ca351a0a0490e5e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=c7468dc0535032108ca351a0a0490e5e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c7468dc0535032108ca351a0a0490e5e"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=string,uiTypeLabel=String,uiUniqueId=fd93ca1e-b5f5-4084-8988-eadc6c37a90a</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>spoc_email</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="String">string</internal_type>
+        <label>SPOC Email</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</model>
+        <model_id>07468dc0535032108ca351a0a0490e1c</model_id>
+        <model_table>sys_hub_action_type_snapshot</model_table>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <next_element/>
+        <order>10</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>d7468dc0535032108ca351a0a0490e82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d7468dc0535032108ca351a0a0490e82"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d7468dc0535032108ca351a0a0490e82"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=07468dc0535032108ca351a0a0490e1c"/>
+    <sys_hub_action_status_metadata action="delete_multiple" query="action_type_id=07468dc0535032108ca351a0a0490e1c^sys_idNOT INdb468dc0535032108ca351a0a0490e9e"/>
+    <sys_hub_action_status_metadata action="INSERT_OR_UPDATE">
+        <action_type_id display_value="Evaluate Candidate">07468dc0535032108ca351a0a0490e1c</action_type_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:24:00</sys_created_on>
+        <sys_id>db468dc0535032108ca351a0a0490e9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:24:00</sys_updated_on>
+    </sys_hub_action_status_metadata>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=db468dc0535032108ca351a0a0490e9e"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_sys_id</element>
+        <help/>
+        <hint/>
+        <label>Candidate Sys ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_input_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>c7468dc0535032108ca351a0a0490e23</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_input_07468dc0535032108ca351a0a0490e1c"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>score</element>
+        <help/>
+        <hint/>
+        <label>Score</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:58</sys_created_on>
+        <sys_id>03468dc0535032108ca351a0a0490e44</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_name</element>
+        <help/>
+        <hint/>
+        <label>Candidate Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>13468dc0535032108ca351a0a0490e68</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>technology_name</element>
+        <help/>
+        <hint/>
+        <label>Technology Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>1f468dc0535032108ca351a0a0490e78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>threshold</element>
+        <help/>
+        <hint/>
+        <label>Threshold</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>43468dc0535032108ca351a0a0490e59</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__action_status__</element>
+        <help/>
+        <hint/>
+        <label>Action Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>4f468dc0535032108ca351a0a0490e54</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_link</element>
+        <help/>
+        <hint/>
+        <label>Candidate Link</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>53468dc0535032108ca351a0a0490e7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>result</element>
+        <help/>
+        <hint/>
+        <label>Result</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>87468dc0535032108ca351a0a0490e5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>spoc_email</element>
+        <help/>
+        <hint/>
+        <label>SPOC Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>93468dc0535032108ca351a0a0490e92</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>candidate_email</element>
+        <help/>
+        <hint/>
+        <label>Candidate Email</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>97468dc0535032108ca351a0a0490e81</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>__dont_treat_as_error__</element>
+        <help/>
+        <hint/>
+        <label>Don't Treat as Error</label>
+        <language>en</language>
+        <name>var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:23:59</sys_created_on>
+        <sys_id>db468dc0535032108ca351a0a0490e63</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 08:23:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_07468dc0535032108ca351a0a0490e1c"/>
+    <sys_hub_action_type_definition action="UPDATE">
+        <sys_id>7183c9cc531032108ca351a0a0490e6e</sys_id>
+        <latest_snapshot>07468dc0535032108ca351a0a0490e1c</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch1-08-20-2025_09-08-2025_1328.zip</compiler_build>
+    </sys_hub_action_type_definition>
+</record_update>

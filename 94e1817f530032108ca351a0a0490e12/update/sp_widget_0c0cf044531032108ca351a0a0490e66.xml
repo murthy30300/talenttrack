@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_widget">
+    <sp_widget action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <client_script><![CDATA[api.controller = function($scope) {
+  var c = this;
+
+  c.answers = {};
+  c.saving = {};
+
+  // Save a single answer
+  c.saveAnswer = function(q) {
+    c.saving[q.sys_id] = true;
+    var ga = new GlideAjax('TalentAjax');
+    ga.addParam('sysparm_name', 'saveAnswer');
+    ga.addParam('sysparm_candidate', c.data.candidateSysId);
+    ga.addParam('sysparm_question', q.sys_id);
+    ga.addParam('sysparm_answer', c.answers[q.sys_id] || '');
+    ga.getXMLAnswer(function(response) {
+      c.saving[q.sys_id] = false;
+      $scope.$applyAsync();
+    });
+  };
+
+  // Submit assessment
+  c.submitAssessment = function() {
+    if (!confirm("Submit your assessment?")) return;
+    var ga = new GlideAjax('TalentAjax');
+    ga.addParam('sysparm_name', 'submitAssessment');
+    ga.addParam('sysparm_candidate', c.data.candidateSysId);
+    ga.getXMLAnswer(function(resp) {
+      if (resp === 'OK') {
+        alert("Assessment submitted! Redirecting to result page...");
+        window.location.href = '/sp?id=assessment_result&candidate=' + c.data.candidateSysId;
+      } else {
+        alert("Error: " + resp);
+      }
+    });
+  };
+};
+]]></client_script>
+        <controller_as>c</controller_as>
+        <css/>
+        <data_table>sp_instance</data_table>
+        <demo_data/>
+        <description/>
+        <docs/>
+        <field_list/>
+        <has_preview>false</has_preview>
+        <id/>
+        <internal>false</internal>
+        <link><![CDATA[function link(scope, element, attrs, controller) {
+  
+}]]></link>
+        <name>Take Assessment</name>
+        <option_schema/>
+        <public>false</public>
+        <roles/>
+        <script><![CDATA[(function() {
+  data.candidateSysId = $sp.getParameter('candidate'); // from URL
+  data.questions = [];
+
+  if (!data.candidateSysId) {
+    data.error = "Candidate not found. Please register first.";
+    return;
+  }
+
+  // Get candidate
+  var cand = new GlideRecord('candidate');  // replace if your table name differs
+  if (!cand.get(data.candidateSysId)) {
+    data.error = "Invalid candidate record.";
+    return;
+  }
+
+  data.candidate = {
+    sys_id: cand.getUniqueValue(),
+    name: cand.u_name.toString(),
+    email: cand.u_email.toString(),
+    technology: cand.u_technology.toString()
+  };
+
+  // Load questions for candidate’s technology
+  var q = new GlideRecord('question');   // replace if your table name differs
+  q.addQuery('u_technology', data.candidate.technology);
+  q.query();
+  while (q.next()) {
+    var opts = [];
+    if (q.u_options) {
+      opts = String(q.u_options).split(',').map(function(s) { return s.trim(); });
+    }
+    data.questions.push({
+      sys_id: q.getUniqueValue(),
+      text: q.u_question_text.toString(),
+      options: opts
+    });
+  }
+})();
+]]></script>
+        <servicenow>false</servicenow>
+        <sys_class_name>sp_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 07:53:20</sys_created_on>
+        <sys_id>0c0cf044531032108ca351a0a0490e66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Take Assessment</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sp_widget_0c0cf044531032108ca351a0a0490e66</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 07:53:20</sys_updated_on>
+        <template><![CDATA[<div ng-if="data.error">
+  <div class="alert alert-danger">{{data.error}}</div>
+</div>
+
+<div ng-if="!data.error">
+  <h3>Assessment for {{data.candidate.name}}</h3>
+  <p>Technology: {{data.candidate.technology}}</p>
+
+  <form>
+    <div ng-repeat="q in data.questions" style="margin:15px 0;padding:10px;border:1px solid #ccc;border-radius:8px;">
+      <strong>Q{{$index + 1}}: </strong>{{q.text}}
+
+      <div ng-repeat="opt in q.options">
+        <label>
+          <input type="radio" name="{{q.sys_id}}" ng-model="answers[q.sys_id]" ng-value="opt">
+          {{opt}}
+        </label>
+      </div>
+
+      <button type="button" class="btn btn-sm btn-primary" ng-click="saveAnswer(q)" ng-disabled="saving[q.sys_id]">
+        {{saving[q.sys_id] ? 'Saving...' : 'Save Answer'}}
+      </button>
+    </div>
+
+    <button type="button" class="btn btn-success" ng-click="submitAssessment()">
+      Submit Assessment
+    </button>
+  </form>
+</div>
+]]></template>
+    </sp_widget>
+</record_update>

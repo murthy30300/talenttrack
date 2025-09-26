@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="09fb893f534032108ca351a0a0490e40" label="Result" max_length="40" name="x_1815678_online_0_result" type="collection">
+        <element label="Score Total" max_length="40" name="score_total" type="integer"/>
+        <element label="Evaluated On" max_length="40" name="evaluated_on" type="glide_date_time"/>
+        <element choice="3" label="Result" max_length="40" name="result" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Fail" sequence="1" value="fail"/>
+                <element inactive_on_update="false" label="Pass" sequence="0" value="pass"/>
+            </choice>
+        </element>
+        <element label="Candidate" max_length="32" name="candidate" reference="x_1815678_online_0_candidate" type="reference"/>
+        <element label="Threshold" max_length="40" name="threshold" type="integer"/>
+        <index name="index">
+            <element name="candidate"/>
+        </index>
+    </element>
+</database>

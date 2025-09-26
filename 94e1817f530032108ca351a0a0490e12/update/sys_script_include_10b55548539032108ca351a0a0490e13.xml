@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1815678_online_0.AssessmentAjaxProcessor</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>AssessmentAjaxProcessor</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AssessmentAjaxProcessor = Class.create();
+AssessmentAjaxProcessor.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+    
+    getCandidateInfo: function() {
+        var candidateId = this.getParameter('candidate_id');
+        var technologyId = this.getParameter('technology_id');
+        
+        var candidateGR = new GlideRecord('x_1815678_online_0_candidate');
+        var technologyGR = new GlideRecord('x_1815678_online_0_technology');
+        
+        var result = {};
+        
+        if (candidateGR.get(candidateId)) {
+            result.candidateName = candidateGR.name.toString();
+        }
+        
+        if (technologyGR.get(technologyId)) {
+            result.technologyName = technologyGR.name.toString();
+        }
+        
+        return JSON.stringify(result);
+    },
+    
+    getQuestions: function() {
+        var technologyId = this.getParameter('technology_id');
+        
+        var questionGR = new GlideRecord('x_1815678_online_0_question');
+        questionGR.addQuery('technology', technologyId);
+        questionGR.orderBy('RAND()'); // Random order
+        questionGR.query();
+        
+        var questions = [];
+        
+        while (questionGR.next()) {
+            questions.push({
+                sys_id: questionGR.sys_id.toString(),
+                question_text: questionGR.question_text.toString(),
+                question_type: questionGR.question_type.toString(),
+                options: questionGR.options.toString(),
+                correct_answer: questionGR.correct_answer.toString()
+            });
+        }
+        
+        return JSON.stringify(questions);
+    },
+    
+    submitAssessment: function() {
+        var candidateId = this.getParameter('candidate_id');
+        var technologyId = this.getParameter('technology_id');
+        var answers = JSON.parse(this.getParameter('answers'));
+        var timeTaken = parseInt(this.getParameter('time_taken'));
+        
+        var score = 0;
+        var totalQuestions = answers.length;
+        
+        // Process each answer
+        for (var i = 0; i < answers.length; i++) {
+            var answerData = answers[i];
+            var isCorrect = false;
+            var questionScore = 0;
+            
+            // Get question details
+            var questionGR = new GlideRecord('x_1815678_online_0_question');
+            if (questionGR.get(answerData.question_id)) {
+                
+                // Check if answer is correct
+                if (questionGR.question_type == 'MCQ') {
+                    if (answerData.answer === questionGR.correct_answer.toString()) {
+                        isCorrect = true;
+                        questionScore = 1;
+                        score++;
+                    }
+                } else {
+                    // For short answers, give partial credit or manual review needed
+                    // For now, we'll mark as correct if answer is provided
+                    if (answerData.answer && answerData.answer.length > 0) {
+                        isCorrect = true;
+                        questionScore = 1;
+                        score++;
+                    }
+                }
+                
+                // Create response record
+                var responseGR = new GlideRecord('x_1815678_online_0_response');
+                responseGR.initialize();
+                responseGR.candidate = candidateId;
+                responseGR.question = answerData.question_id;
+                responseGR.answer = answerData.answer;
+                responseGR.is_correct = isCorrect;
+                responseGR.score = questionScore;
+                responseGR.insert();
+            }
+        }
+        
+        // Get technology threshold
+        var technologyGR = new GlideRecord('x_1815678_online_0_technology');
+        var threshold = 70; // default
+        if (technologyGR.get(technologyId)) {
+            threshold = parseInt(technologyGR.threshold_score) || 70;
+        }
+        
+        // Calculate percentage and result
+        var percentage = totalQuestions > 0 ? Math.round((score / totalQuestions) * 100) : 0;
+        var result = percentage >= threshold ? 'Pass' : 'Fail';
+        
+        // Create result record
+        var resultGR = new GlideRecord('x_1815678_online_0_result');
+        resultGR.initialize();
+        resultGR.candidate = candidateId;
+        resultGR.score_total = score;
+        resultGR.result = result;
+        resultGR.evaluated_on = new GlideDateTime();
+        resultGR.threshold = threshold;
+        resultGR.insert();
+        
+        // Update candidate status
+        var candidateGR = new GlideRecord('x_1815678_online_0_candidate');
+        if (candidateGR.get(candidateId)) {
+            candidateGR.status = 'Completed';
+            candidateGR.update();
+        }
+        
+        return JSON.stringify({
+            score: score,
+            total_questions: totalQuestions,
+            percentage: percentage,
+            result: result,
+            threshold: threshold,
+            time_taken: timeTaken
+        });
+    },
+    
+    type: 'AssessmentAjaxProcessor'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 09:32:51</sys_created_on>
+        <sys_id>10b55548539032108ca351a0a0490e13</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>AssessmentAjaxProcessor</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_script_include_10b55548539032108ca351a0a0490e13</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 15:49:08</sys_updated_on>
+    </sys_script_include>
+</record_update>

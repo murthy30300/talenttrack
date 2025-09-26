@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>false</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1815678_online_0_candidate</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Enable Take Assessment</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    
+    // Add debug logging to see if business rule is even firing
+    gs.info('=== BUSINESS RULE FIRED ===');
+    gs.info('Operation: ' + current.operation());
+    gs.info('Candidate Name: ' + current.name);
+    gs.info('Technology: ' + current.technology);
+    gs.info('Technology Display: ' + current.technology.getDisplayValue());
+    gs.info('Status: ' + current.status);
+    gs.info('==============================');
+    
+    try {
+        // Simple logic - just check if technology is selected
+        if (current.technology) {
+            gs.info('Technology is selected, checking questions...');
+            
+            // Check if questions exist for selected technology
+            var questionGR = new GlideRecord('x_1815678_online_0_question'); // UPDATE THIS to your actual question table name
+            questionGR.addQuery('technology', current.technology);
+            questionGR.query();
+            
+            var questionCount = questionGR.getRowCount();
+            gs.info('Found ' + questionCount + ' questions for this technology');
+            
+            if (questionCount > 0) {
+                gs.info('Questions found! Updating status to In Progress...');
+                
+                // Update status to show assessment is available
+                var candidateGR = new GlideRecord('x_1815678_online_0_candidate'); // UPDATE THIS to your actual candidate table name
+                if (candidateGR.get(current.sys_id)) {
+                    candidateGR.status = 'In Progress';
+                    candidateGR.update();
+                    gs.info('Status updated successfully!');
+                } else {
+                    gs.error('Could not find candidate record to update');
+                }
+            } else {
+                gs.warn('No questions found for technology: ' + current.technology.getDisplayValue());
+            }
+        } else {
+            gs.info('No technology selected yet');
+        }
+        
+    } catch (error) {
+        gs.error('Error in Enable Take Assessment business rule: ' + error.message);
+        gs.error('Error details: ' + error.toString());
+    }
+    
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:51:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b70ccdc8535032108ca351a0a0490ed4</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_name>Enable Take Assessment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_script_b70ccdc8535032108ca351a0a0490ed4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 02:28:02</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=b70ccdc8535032108ca351a0a0490ed4"/>
+</record_update>

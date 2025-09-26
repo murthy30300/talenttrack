@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_1815678_online_0_assessment_page.do</endpoint>
+        <html>&lt;j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide"&gt;&#13;
+    &lt;j:set var="jvar_candidate_id" value="${param.sysparm_candidate}" /&gt;&#13;
+    &lt;j:set var="jvar_technology_id" value="${param.sysparm_technology}" /&gt;&#13;
+&lt;html&gt;&#13;
+&lt;head&gt;&#13;
+    &lt;title&gt;Assessment Portal&lt;/title&gt;&#13;
+    &lt;meta charset="UTF-8"/&gt;&#13;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;&#13;
+    &lt;style&gt;&#13;
+        body { font-family: Arial, sans-serif; background:#f4f4f4; margin:0; padding:20px; }&#13;
+        .assessment-container { max-width:900px; margin:0 auto; background:#fff; padding:30px; border-radius:8px; }&#13;
+        .question-card { margin:20px 0; padding:15px; border:1px solid #ddd; border-radius:6px; background:#fafafa; }&#13;
+        .option input[type="radio"] { margin-right:10px; }&#13;
+        .submit-btn { padding:12px 30px; background:#0066cc; color:#fff; border:none; border-radius:5px; cursor:pointer; }&#13;
+        .submit-btn:disabled { background:#ccc; cursor:not-allowed; }&#13;
+        .timer { position:fixed; top:20px; right:20px; background:#ff4444; color:#fff; padding:10px 15px; border-radius:5px; font-weight:bold; }&#13;
+        .progress-container { margin:15px 0; background:#e0e0e0; border-radius:10px; height:20px; overflow:hidden; }&#13;
+        .progress-bar { height:100%; width:0%; background:linear-gradient(90deg, #0066cc, #004499); transition:width 0.3s; }&#13;
+        .result-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:2000; }&#13;
+        .result-content { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); background:#fff; padding:30px; border-radius:10px; text-align:center; min-width:300px; }&#13;
+        .result-score { font-size:36px; font-weight:bold; margin:20px 0; }&#13;
+        .result-pass { color:#28a745; }&#13;
+        .result-fail { color:#dc3545; }&#13;
+    &lt;/style&gt;&#13;
+&lt;/head&gt;&#13;
+&lt;body&gt;&#13;
+    &lt;div id="timer" class="timer"&gt;Time Left: &lt;span id="timeDisplay"&gt;30:00&lt;/span&gt;&lt;/div&gt;&#13;
+&#13;
+    &lt;div class="assessment-container"&gt;&#13;
+        &lt;div class="progress-container"&gt;&#13;
+            &lt;div id="progressBar" class="progress-bar"&gt;&lt;/div&gt;&#13;
+        &lt;/div&gt;&#13;
+        &lt;p id="progressText"&gt;0 of 0 questions answered&lt;/p&gt;&#13;
+&#13;
+        &lt;form id="assessmentForm"&gt;&#13;
+            &lt;div id="questionsContainer"&gt;&lt;/div&gt;&#13;
+            &lt;div class="submit-section"&gt;&#13;
+                &lt;button id="submitBtn" type="button" class="submit-btn" disabled="disabled"&gt;Submit and Finish&lt;/button&gt;&#13;
+            &lt;/div&gt;&#13;
+        &lt;/form&gt;&#13;
+    &lt;/div&gt;&#13;
+&#13;
+    &lt;div id="resultModal" class="result-modal"&gt;&#13;
+        &lt;div class="result-content"&gt;&#13;
+            &lt;h2&gt;Assessment Complete!&lt;/h2&gt;&#13;
+            &lt;div id="resultScore" class="result-score"&gt;&lt;/div&gt;&#13;
+            &lt;div id="resultDetails"&gt;&lt;/div&gt;&#13;
+            &lt;button onclick="closeAssessment()" class="submit-btn" style="margin-top:20px;"&gt;Close Assessment&lt;/button&gt;&#13;
+        &lt;/div&gt;&#13;
+    &lt;/div&gt;&#13;
+&#13;
+    &lt;script type="text/javascript"&gt;&#13;
+    &lt;![CDATA[&#13;
+        'use strict';&#13;
+&#13;
+        const candidateId = '$jvar_candidate_id';&#13;
+        const technologyId = '$jvar_technology_id';&#13;
+        let questions = [];&#13;
+        const timeLimit = 30 * 60;&#13;
+        let timeLeft = timeLimit;&#13;
+        let timerInterval;&#13;
+        const startTime = new Date();&#13;
+&#13;
+        const renderQuestions = () =&gt; {&#13;
+            const container = document.getElementById('questionsContainer');&#13;
+            container.innerHTML = '';&#13;
+            questions.forEach((q,i)=&gt;{&#13;
+                const card = document.createElement('div');&#13;
+                card.className = 'question-card';&#13;
+&#13;
+                const title = document.createElement('div');&#13;
+                title.className = 'question-title';&#13;
+                title.textContent = `Question ${i+1}: ${q.question_text}`;&#13;
+                card.appendChild(title);&#13;
+&#13;
+                if(q.question_type==='MCQ'){&#13;
+                    const optsDiv = document.createElement('div');&#13;
+                    optsDiv.className = 'question-options';&#13;
+                    const opts = JSON.parse(q.options);&#13;
+                    for(const key of Object.keys(opts)){&#13;
+                        const optDiv = document.createElement('div');&#13;
+                        optDiv.className = 'option';&#13;
+                        optDiv.onclick = ()=&gt;selectOption(optDiv,i,key);&#13;
+&#13;
+                        const radio = document.createElement('input');&#13;
+                        radio.type='radio';&#13;
+                        radio.name=`question_${i}`;&#13;
+                        radio.value=key;&#13;
+                        radio.id=`q${i}_${key}`;&#13;
+&#13;
+                        const label = document.createElement('label');&#13;
+                        label.htmlFor=`q${i}_${key}`;&#13;
+                        label.textContent = `${key}. ${opts[key]}`;&#13;
+&#13;
+                        optDiv.appendChild(radio);&#13;
+                        optDiv.appendChild(label);&#13;
+                        optsDiv.appendChild(optDiv);&#13;
+                    }&#13;
+                    card.appendChild(optsDiv);&#13;
+                } else {&#13;
+                    const ta = document.createElement('textarea');&#13;
+                    ta.name=`question_${i}`;&#13;
+                    ta.rows=3;&#13;
+                    ta.style.width='100%';&#13;
+                    card.appendChild(ta);&#13;
+                }&#13;
+                container.appendChild(card);&#13;
+            });&#13;
+            document.getElementById('submitBtn').disabled=false;&#13;
+        };&#13;
+&#13;
+        const selectOption = (optDiv, idx, key)=&gt;{&#13;
+            optDiv.closest('.question-card')?.querySelectorAll('.option').forEach(o=&gt;o.classList.remove('selected'));&#13;
+            optDiv.classList.add('selected');&#13;
+            optDiv.querySelector('input[type="radio"]')?.checked=true;&#13;
+            updateProgress();&#13;
+        };&#13;
+&#13;
+        const updateProgress = ()=&gt;{&#13;
+            const total = questions.length;&#13;
+            let answered=0;&#13;
+            for(let i=0;i&lt;total;i++){&#13;
+                const elems = document.querySelectorAll(`[name="question_${i}"]`);&#13;
+                if([...elems].some(el=&gt;(el.type==='radio' &amp;&amp; el.checked)||(el.tagName==='TEXTAREA' &amp;&amp; el.value.trim()!==''))) answered++;&#13;
+            }&#13;
+            const pct = total&gt;0?(answered/total)*100:0;&#13;
+            document.getElementById('progressBar').style.width=`${pct}%`;&#13;
+            document.getElementById('progressText').textContent=`${answered} of ${total} questions answered`;&#13;
+        };&#13;
+&#13;
+        const startTimer = ()=&gt;{&#13;
+            timerInterval=setInterval(()=&gt;{&#13;
+                timeLeft--;&#13;
+                const min=Math.floor(timeLeft/60);&#13;
+                const sec=timeLeft%60;&#13;
+                document.getElementById('timeDisplay').textContent=`${String(min).padStart(2,'0')}:${String(sec).padStart(2,'0')}`;&#13;
+                if(timeLeft&lt;=0){ clearInterval(timerInterval); submitAssessment(); }&#13;
+            },1000);&#13;
+        };&#13;
+&#13;
+        const submitAssessment = ()=&gt;{&#13;
+            const btn=document.getElementById('submitBtn');&#13;
+            btn.disabled=true; btn.textContent='Submitting...';&#13;
+            const answers=questions.map((q,i)=&gt;{&#13;
+                let ans='';&#13;
+                if(q.question_type==='MCQ') ans=document.querySelector(`input[name="question_${i}"]:checked`)?.value??'';&#13;
+                else ans=document.querySelector(`textarea[name="question_${i}"]`)?.value.trim()??'';&#13;
+                return {question_id:q.sys_id, answer:ans};&#13;
+            });&#13;
+&#13;
+            const ga=new GlideAjax('AssessmentAjaxProcessor');&#13;
+            ga.addParam('sysparm_name','submitAssessment');&#13;
+            ga.addParam('candidate_id',candidateId);&#13;
+            ga.addParam('technology_id',technologyId);&#13;
+            ga.addParam('answers',JSON.stringify(answers));&#13;
+            ga.addParam('time_taken',Math.floor((new Date()-startTime)/1000));&#13;
+            ga.getXMLAnswer(response=&gt;{&#13;
+                if(response) showResults(JSON.parse(response));&#13;
+                else{ alert('Error submitting assessment'); btn.disabled=false; btn.textContent='Submit and Finish'; }&#13;
+            });&#13;
+        };&#13;
+&#13;
+        const showResults = (res)=&gt;{&#13;
+            clearInterval(timerInterval);&#13;
+            const modal=document.getElementById('resultModal');&#13;
+            const scoreDiv=document.getElementById('resultScore');&#13;
+            const detailsDiv=document.getElementById('resultDetails');&#13;
+            const pct=res.total_questions&gt;0?Math.round((res.score/res.total_questions)*100):0;&#13;
+            scoreDiv.textContent=`${res.score} / ${res.total_questions} (${pct} percent)`;&#13;
+            scoreDiv.className='result-score '+(res.result==='Pass'?'result-pass':'result-fail');&#13;
+            detailsDiv.innerHTML=`&lt;p&gt;&lt;strong&gt;Result: &lt;/strong&gt;${res.result}&lt;/p&gt;&#13;
+            &lt;p&gt;&lt;strong&gt;Threshold: &lt;/strong&gt;${res.threshold} percent&lt;/p&gt;&#13;
+            &lt;p&gt;&lt;strong&gt;Time Taken: &lt;/strong&gt;${Math.floor(res.time_taken/60)} minutes ${res.time_taken%60} seconds&lt;/p&gt;`;&#13;
+            modal.style.display='block';&#13;
+        };&#13;
+&#13;
+        const closeAssessment=()=&gt;window.close();&#13;
+        window.onbeforeunload=()=&gt; 'Are you sure you want to leave? Your progress will be lost.';&#13;
+&#13;
+        const loadCandidateInfo = ()=&gt;{&#13;
+            const ga=new GlideAjax('AssessmentAjaxProcessor');&#13;
+            ga.addParam('sysparm_name','getCandidateInfo');&#13;
+            ga.addParam('candidate_id',candidateId);&#13;
+            ga.addParam('technology_id',technologyId);&#13;
+            ga.getXMLAnswer(response=&gt;{&#13;
+                if(response){&#13;
+                    const data=JSON.parse(response);&#13;
+                    const info=document.createElement('p');&#13;
+                    info.textContent=`Candidate: ${data.candidateName} Technology: ${data.technologyName}`;&#13;
+                    document.querySelector('.assessment-container').prepend(info);&#13;
+                }&#13;
+            });&#13;
+        };&#13;
+&#13;
+        const loadQuestions = ()=&gt;{&#13;
+            const ga=new GlideAjax('AssessmentAjaxProcessor');&#13;
+            ga.addParam('sysparm_name','getQuestions');&#13;
+            ga.addParam('technology_id',technologyId);&#13;
+            ga.getXMLAnswer(response=&gt;{&#13;
+                if(response){&#13;
+                    questions=JSON.parse(response);&#13;
+                    renderQuestions();&#13;
+                    updateProgress();&#13;
+                } else alert('Failed to load questions. Contact admin.');&#13;
+            });&#13;
+        };&#13;
+&#13;
+        window.onload=()=&gt;{&#13;
+            loadCandidateInfo();&#13;
+            loadQuestions();&#13;
+            startTimer();&#13;
+        };&#13;
+&#13;
+        setInterval(updateProgress,500);&#13;
+&#13;
+    ]]&gt;&#13;
+    &lt;/script&gt;&#13;
+&lt;/body&gt;&#13;
+&lt;/html&gt;&#13;
+&lt;/j:jelly&gt;&#13;
+</html>
+        <name>assessment_page</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 09:39:27</sys_created_on>
+        <sys_id>400e0d8c535032108ca351a0a0490e10</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>assessment_page</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_ui_page_400e0d8c535032108ca351a0a0490e10</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 02:27:43</sys_updated_on>
+    </sys_ui_page>
+</record_update>

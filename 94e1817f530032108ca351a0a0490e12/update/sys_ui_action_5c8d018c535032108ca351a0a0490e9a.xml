@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>take_assessment</action_name>
+        <active>false</active>
+        <client>true</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>current.status == 'In Progress'</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Take Assessment</name>
+        <onclick>openAssessment()</onclick>
+        <order>100</order>
+        <script><![CDATA[function openAssessment() {
+    try {
+        var candidateId = g_form.getUniqueValue();
+        var technologyId = g_form.getValue('x_1815678_online_0_technology');
+
+        console.log("Candidate sys_id:", candidateId);
+        console.log("Technology sys_id:", technologyId);
+
+        if (!candidateId) {
+            alert("Please save the candidate record before starting the assessment.");
+            return false;
+        }
+		if (!technologyId) {
+        alert("Please select a Technology before starting the assessment.");
+        return false;
+    }
+        
+
+        var url = 'x_1815678_online_0_assessment_page.do' +
+            '?sysparm_candidate=' + encodeURIComponent(candidateId) +
+            '&sysparm_technology=' + encodeURIComponent(technologyId);
+
+        var win = window.open(url, '_blank',
+            'width=1200,height=800,scrollbars=yes,resizable=yes,location=no,menubar=no,toolbar=no');
+
+        if (!win) {
+            alert("Popup blocked. Please allow popups for this site.");
+        }
+
+        return false;
+    } catch (e) {
+        alert("Error opening assessment: " + e.message);
+        console.error(e);
+        return false;
+    }
+}
+]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 08:57:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5c8d018c535032108ca351a0a0490e9a</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>Take Assessment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_ui_action_5c8d018c535032108ca351a0a0490e9a</sys_update_name>
+        <sys_updated_by>david.loo</sys_updated_by>
+        <sys_updated_on>2025-09-26 02:26:45</sys_updated_on>
+        <table>x_1815678_online_0_candidate</table>
+        <ui11_compatible>false</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

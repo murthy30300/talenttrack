@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="54338dbf530032108ca351a0a0490edf" sys_domain="global" table="x_1815678_online_0_oc_candidate_details" version="3" view="">
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1815678_online_0_oc_candidate_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-24 13:31:55</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>54338dbf530032108ca351a0a0490edf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1815678_online_0_oc_candidate_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+            <sys_update_name>sys_ui_section_54338dbf530032108ca351a0a0490edf</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-24 13:31:55</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</application>
+        <file_path/>
+        <instance_id>e81a494adbd28a50ebdd2a5913961966</instance_id>
+        <instance_name>dev272730</instance_name>
+        <name>sys_ui_section_54338dbf530032108ca351a0a0490edf</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="54338dbf530032108ca351a0a0490edf" sys_domain="global" table="x_1815678_online_0_oc_candidate_details" version="3" view=""><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1815678_online_0_oc_candidate_details</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-24 13:31:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>54338dbf530032108ca351a0a0490edf</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1815678_online_0_oc_candidate_details</sys_name><sys_overrides/><sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package><sys_policy/><sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope><sys_update_name>sys_ui_section_54338dbf530032108ca351a0a0490edf</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-24 13:31:55</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1269326664</payload_hash>
+        <record_name>Candidate</record_name>
+        <reverted_from/>
+        <source>14e1817f530032108ca351a0a0490ede</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 13:31:56</sys_created_on>
+        <sys_id>2833cdbf530032108ca351a0a0490e53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1997bec6d220000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 13:31:56</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>e433cdbf9d0032104adc2647d74ece53</update_guid>
+        <update_guid_history>e433cdbf9d0032104adc2647d74ece53:-1269326664</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 13:51:06</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>e04f82e96ce9470392ae4d5d0a3081b1</sys_id>
+        <sys_metadata>54338dbf530032108ca351a0a0490edf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1815678_online_0_oc_candidate_details</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_parent display_value="">c8338dbf530032108ca351a0a0490ef5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_scope_delete display_value="">3f5a088182a74fc6a7faae328d4d68c9</sys_scope_delete>
+        <sys_update_name>sys_ui_section_54338dbf530032108ca351a0a0490edf</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_54338dbf530032108ca351a0a0490edf">2833cdbf530032108ca351a0a0490e53</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 13:51:06</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

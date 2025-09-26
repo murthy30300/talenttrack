@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1379853b534032108ca351a0a0490ead" label="Technology" max_length="40" name="x_1815678_online_0_technology" type="collection">
+        <element label="SPOC" max_length="32" name="spoc" reference="sys_user" type="reference"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Threshold Score" max_length="40" name="threshold_score" type="integer"/>
+        <index name="index">
+            <element name="spoc"/>
+        </index>
+    </element>
+</database>

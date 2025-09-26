@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1815678_online_0.oc_tester" name="x_1815678_online_0.oc_tester">1ce1817f530032108ca351a0a0490ee3</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 13:26:11</sys_created_on>
+        <sys_id>94e1817f530032108ca351a0a0490ee7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>1ce1817f530032108ca351a0a0490ee3</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_update_name>sys_embedded_help_role_94e1817f530032108ca351a0a0490ee7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 13:26:11</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

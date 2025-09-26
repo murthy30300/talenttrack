@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 14:00:48</sys_created_on>
+        <sys_id>a7c9017b534032108ca351a0a0490ea7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1815678_online_0_candidate.x_1815678_online_0.oc_admin</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_security_acl display_value="x_1815678_online_0_candidate">e3c9017b534032108ca351a0a0490ea4</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_a7c9017b534032108ca351a0a0490ea7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 14:00:48</sys_updated_on>
+        <sys_user_role display_value="x_1815678_online_0.oc_admin" name="x_1815678_online_0.oc_admin">a0e1817f530032108ca351a0a0490ef1</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</application>
+        <file_path/>
+        <instance_id>e81a494adbd28a50ebdd2a5913961966</instance_id>
+        <instance_name>dev272730</instance_name>
+        <name>sys_security_acl_role_a7c9017b534032108ca351a0a0490ea7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-24 14:00:48</sys_created_on><sys_id>a7c9017b534032108ca351a0a0490ea7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1815678_online_0_candidate.x_1815678_online_0.oc_admin</sys_name><sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package><sys_policy/><sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope><sys_security_acl display_value="x_1815678_online_0_candidate">e3c9017b534032108ca351a0a0490ea4</sys_security_acl><sys_update_name>sys_security_acl_role_a7c9017b534032108ca351a0a0490ea7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-24 14:00:48</sys_updated_on><sys_user_role display_value="x_1815678_online_0.oc_admin" name="x_1815678_online_0.oc_admin">a0e1817f530032108ca351a0a0490ef1</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-859860467</payload_hash>
+        <record_name>x_1815678_online_0_candidate.x_1815678_online_0.oc_admin</record_name>
+        <reverted_from/>
+        <source>14e1817f530032108ca351a0a0490ede</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 14:00:49</sys_created_on>
+        <sys_id>e7c9017b534032108ca351a0a0490eaa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1997c06dea50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 14:00:49</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>6fc9017b9d403210906e25a28d9a1fa9</update_guid>
+        <update_guid_history>6fc9017b9d403210906e25a28d9a1fa9:-859860467</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1815678_online_0_candidate.x_1815678_online_0.oc_admin">67da89bb534032108ca351a0a0490ef0</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 14:05:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>1e0faef2b9b7419c8e2f9e7d3e050604</sys_id>
+        <sys_metadata>a7c9017b534032108ca351a0a0490ea7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1815678_online_0_candidate.x_1815678_online_0.oc_admin</sys_name>
+        <sys_package display_value="Online Candidate Assessment " source="x_1815678_online_0">94e1817f530032108ca351a0a0490e12</sys_package>
+        <sys_parent display_value="">e3c9017b534032108ca351a0a0490ea4</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Online Candidate Assessment ">94e1817f530032108ca351a0a0490e12</sys_scope>
+        <sys_scope_delete display_value="">3f5a088182a74fc6a7faae328d4d68c9</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_a7c9017b534032108ca351a0a0490ea7</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_a7c9017b534032108ca351a0a0490ea7">e7c9017b534032108ca351a0a0490eaa</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 14:05:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
